@@ -6,13 +6,11 @@ import Skills from "./components/Skills.js";
 import Blogs from "./components/Blogs.js";
 import Socials from "./components/Socials.js";
 import Footer from "./components/Footer.js";
-import Education from "./components/Education.js";
 import styles from "./App.module.css";
 import ContactForm from "./components/ContactForm.js";
 
 const App = () => {
   const projectsRef = useRef(null);
-  const educationRef = useRef(null);
   const skillsRef = useRef(null);
   const blogsRef = useRef(null);
   const socialsRef = useRef(null);
@@ -38,7 +36,6 @@ const App = () => {
         <Navbar
           scrollToSection={scrollToSection}
           projectsRef={projectsRef}
-          educationRef={educationRef}
           skillsRef={skillsRef}
           blogsRef={blogsRef}
           socialsRef={socialsRef}
@@ -48,9 +45,6 @@ const App = () => {
         <About now={now} darkMode={darkMode} />
         <div ref={projectsRef}>
           <Projects darkMode={darkMode} />
-        </div>
-        <div ref={educationRef}>
-          <Education darkMode={darkMode} />
         </div>
         <div ref={skillsRef}>
           <Skills darkMode={darkMode} />
