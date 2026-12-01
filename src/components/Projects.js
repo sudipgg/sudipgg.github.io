@@ -5,64 +5,66 @@ export default function Projects({ darkMode }) {
   const projects = [
     {
       id: 0,
-      name: "plant disease detection FYP",
-      link: "https://github.com/sudipsudip001/plant_disease_detection_FYP",
-      description:
-        "A mobile application for plant disease detection as part of my final year project for Computer Science degree.",
+      name: "Spam message detection",
+      link: "https://spamdetection.sudipshrestha.space/",
+      description: (
+        <>
+          My first Machine learning application hosted online through AWS,
+          in my subdomain. It detects if the text entered is spam
+          or not. Details of the repository and hosting are in the github
+          README{' '}
+          <a
+            href="https://github.com/sudipgg/spam-ham"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.descriptionLink}
+            onClick={(e) => e.stopPropagation()}
+          >
+            here
+          </a>.
+        </>
+      )
     },
     {
       id: 1,
-      name: "Football Commentary Generation",
-      link: "https://github.com/fuseai-fellowship/Football-Commentary-Generation",
+      name: "Perplexity clone",
+      link: "https://github.com/sudipgg/perplex_city",
       description:
-        "A football commentary generation project as part of my FuseMachines fellowship that used Object identification, tracking, event detection and LLMs to generate natural sounding commentary.",
+        `
+        It's a clone of perplexity. It uses LLM to answer user questions
+        without hallucination. It makes use of web search followed by
+        retrieval of information from those web pages, followed by
+        chunking and augmenting necessary information to produce final
+        answer.
+        `,
     },
     {
       id: 2,
-      name: "Convolutional Neural Network from Scratch",
-      link: "https://github.com/sudipsudip001/CNN-scratcher",
+      name: "Plant disease detection",
+      link: "https://github.com/sudipgg/plant_disease_detection_FYP",
       description:
-        "In this project I attempted to implement Convolutional Neural Network from scratch. It includes implementing both the forward and backward pass of CNN algorithm.",
+        `
+        This was a final year project to detect plant diseases using
+        images of plant leaves. It was a mobile application made using
+        React Native and FastAPI with the CNN models created and tested
+        using tensorflow. Transfer learning was also used.
+        `,
     },
     {
       id: 3,
-      name: "Heart Disease Prediction",
-      link: "https://github.com/sudipsudip001/hearting",
+      name: "Agent Murdock",
+      link: "https://github.com/sudipgg/agent_murdock",
       description:
-        "A web application to predict whether a person is suffering from heart disease given different values.",
-    },
-    {
-      id: 4,
-      name: "Spam Message Detection",
-      link: "https://github.com/sudipsudip001/spam-ham",
-      description:
-        "A web application that predicts whether the message is spam or not by using NLP techniques.",
-    },
-    {
-      id: 5,
-      name: "nepali_digit_NN",
-      link: "https://github.com/sudipsudip001/nepali_digit_NN",
-      description:
-        "A nepali handwritten digit recognizing Neural Network written in Numpy.",
-    },
-    {
-      id: 6,
-      name: "multimodal_llm",
-      link: "https://github.com/sudipsudip001/multimodal_llm",
-      description:
-        "A finetuned Llama-3 for bank customer service that can handle both text and audio inputs.",
-    },
-    {
-      id: 7,
-      name: "dinosaur game automation",
-      link: "https://github.com/sudipsudip001/allOfAutomation/tree/main/dinosaur%20game%20automator",
-      description:
-        "An automation bot written in Python that can automatically play the Classic dinosaur game using Template Matching.",
+        `
+        It's my first agentic system implementation. Created in langgraph,
+        the purpose of the agent was to answer user questions using either
+        the vector database or web search.
+        `,
     },
   ];
   return (
     <>
-      <h2 className={styles.name}>Projects: </h2>
+      <h2 className={styles.name}>Life's work: </h2>
       <div className={darkMode ? styles.darkOuterDiv : styles.outerDiv}>
         {projects.map((project) => (
           <a

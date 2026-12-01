@@ -27,6 +27,20 @@
 .darkerElement:hover, .element:hover{
     opacity: 0.4;
 }
+.descriptionLink {
+  color: inherit;
+  text-decoration: underline;
+  opacity: 1;
+}
+.element:hover .descriptionLink,
+.darkerElement:hover .descriptionLink {
+  opacity: 1;
+}
+.descriptionLink:hover {
+  color: #0066cc;
+  text-decoration: underline;
+  opacity: 1;
+}
 .projectList, .darkProjectList{
     color: black;
     display: flex;
