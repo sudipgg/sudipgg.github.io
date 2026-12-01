@@ -7,13 +7,10 @@
     align-items: center;
     justify-content: center;
 }
-.C, 
 .python,
-.flask,
 .fastapi,
 .pytorch,
-.js,
-.react{
+.sql{
     height: 100px;
     width: 100px;
 }
