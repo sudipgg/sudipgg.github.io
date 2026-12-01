@@ -25,15 +25,15 @@ export default function About({ now, darkMode }){
                     <div className={`${darkMode? styles.darkIntro: styles.intro} ${showIntro ? styles.fadeIn : styles.fadeOut}`}>
                         <h1>Hi!!</h1>
                         <p>I am <b>Sudip Shrestha.</b></p>
-                        <p>as aspiring AI/Ml engineer from <strong>Kathmandu, Nepal.</strong></p>
+                        <p>an AI/ML engineer from <strong>Kathmandu, Nepal.</strong></p>
                     </div>
                 }
                 <div className={styles.more}>
                     <p>
-                        I could consider myself curious and invested in the field of AI, especially Deep Learning.
-                        Something about it, I find fascinating. Besides that the whole Computer Science domain is
-                        in itself a beauty and I consider myself a romantic, cause I like the purity and aesthetics of
-                        it, if you know what I mean.
+                        I believe that AI is my life's work and I like to work on creating smart systems,
+                        automate boring & repetitive tasks so that much of the human endeavour is
+                        spent on meaningful things. I dream of working on AGI one day. Till then we
+                        keep walking our journey!
                     </p>
                 </div>
             </div>
